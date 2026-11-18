@@ -11,6 +11,10 @@
 
 Ali Ibrahim Alhefzi, Ravi Shankar Reddy, Fareed F. Alfaya, Shaker Hassan S. Alshehri, Debjani Mukherjee, Batool A. Alkhamis, Irshad Ahmad, Saleh Kardm, Ghada Mohamed Koura, Zuhair Al Salim, Ajay Prashad Gautam, Faisal M. Alyazedi, Sara Mohamed Samir, Ahmed Mohamed Fathi Elshiwi, Ahmed M. El Melhat. "Gait asymmetry as a determinant of functional recovery and return to sport after ACL reconstruction: a cross-sectional biomechanical analysis". *Frontiers in Bioengineering and Biotechnology* 14, article 1762965 (2026). DOI: [10.3389/fbioe.2026.1762965](https://doi.org/10.3389/fbioe.2026.1762965). Europe PMC: [PMC13212489](https://europepmc.org/article/PMC/PMC13212489).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The paper's only supplementary file is `Table1.xlsx`. Its `Raw_Data` sheet has a `Group` column and eight numeric columns: `Single_leg_hop_cm`, `Triple_hop_cm`, `Crossover_hop_cm`, `Timed_hop_sec` and four limb symmetry indices (`LSI_single_hop`, `LSI_triple_hop`, `LSI_crossover_hop`, `LSI_timed_hop`). A `Metadata` sheet describes the four LSI columns as "Calculated", and a `README` sheet says "This dataset includes participant-level data comparing RTS and Non-RTS groups on gait-related functional performance." (dated 2025-12-07). The values are transcribed unchanged into `PMC13212489-hop-tests.csv` (`Row` is the sheet row).
@@ -220,7 +224,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "The author(s) declared that financial support was received for this work and/or its publication. Deanship of Research and Graduate Studies, King Khalid University. Project no: RGP: 2/336/46."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
